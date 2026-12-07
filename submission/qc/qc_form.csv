@@ -1,0 +1,55 @@
+layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,g03-c1,all,pass,,480 frames checked; valid v1.1 enums on single driver track drv-g03,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A2,g03-c1,all,pass,,eye_left/eye_right open-half-closed transitions match 20%/80% thresholds; overlap kappa=0.97-1.00,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A3,g03-c1,all,pass,,no glasses/mask occlusion in g03-c1; asymmetric frames 189 & 193 marked eye=unknown,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A4,g03-c1,all,pass,,modality=synthetic_rgb recorded accurately in clips.csv,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A5,g03-c1,all,pass,,"can_review=true with asymmetric (189, 193) and partial_event (466..479)",Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c1,all,pass,DUPLICATE_POINT_ID-bb31ca2b5a,duplicate skeletons on f00028/f00081/f00191 fixed on CVAT; after pass has 150 unique IDs in group 1,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c1,all,pass,,3 synthetic anchors verified on CVAT; overlap NME=0.0148,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c1,all,pass,,"role=driver, driver_id=drv-g03, face_uid=g03-c1-drv, CC0-synthetic permission ok",Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+B,B1,g03-c1,all,pass,,events 18..33 and 466..479 inside clip 0..479 on visible track,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+B,B2,g03-c1,all,pass,,eyes_closed 18..33 (16f > 0.5s); blink 71..85 (15f) & yawn 126..154 (29f) kept false,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+B,B3,g03-c1,all,pass,,"start=18 true, end+1=34 false; overlap agreement F1=1.0 (0 frame boundary error)",Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+B,B4,g03-c1,all,pass,,no missed or extra events after cross-check with independent replica c1-r2,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+B,B5,g03-c1,all,pass,,no overlapping same-type events; CVAT export verified,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+B,B6,g03-c1,all,pass,EVENT_DURATION-e86fe7f212,frames 466..479 (14f at clip end) marked true + partial_event (status=pending),Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+B,B7,g03-c1,all,pass,,events.csv consistent with after export SHA f36f0a12c125,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c1r,all,pass,,1 face box + 7 skeletons (50 unique IDs) grouped in group 1,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c1r,all,pass,,"50 points placed accurately on target face near centre (740, 800)",Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c1r,all,pass,,target face g03-c1r-drv labelled; LaPa non-commercial teaching licence verified,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A1,g03-c2,all,pass,EVENT_STATE_CONFLICT-401f47a76f,480 frames valid enums; fixed early gaze=phone on frames 0..9 to gaze=road,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A2,g03-c2,all,pass,,eye open/half/closed thresholds verified across frames 0..479 (blink at 350..358),Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A3,g03-c2,all,pass,,blur segments 53..63 and 114..119 marked unknown without guessing,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A4,g03-c2,all,pass,,modality=simulated_gray recorded honestly (not claimed as NIR),Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A5,g03-c2,all,pass,,can_review=true + review_reason=blur on frames 53..63 and 114..119,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c2,all,pass,,"3 synthetic anchors (f00120, f00216, f00261) have 1 face + 7 skeletons in group 1",Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c2,all,pass,,landmark positions & geometry verified on all 3 anchors (0 flags),Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c2,all,pass,,"role=driver, driver_id=drv-g03, face_uid=g03-c2-drv, CC0-synthetic permission ok",Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+B,B1,g03-c2,all,pass,,no out-of-range events in g03-c2,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+B,B2,g03-c2,all,pass,EVENT_STATE_CONFLICT-401f47a76f,"gaze=phone runs (10..29=20f, 78..89=12f, 99..113=15f) all <30f so phone_event=false",Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+B,B3,g03-c2,all,pass,,all short phone gazes < 1.0s verified; event attributes false across clip,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+B,B4,g03-c2,all,pass,,verified video: no qualifying >=16f eye closure or >=30f yawn/phone event,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+B,B5,g03-c2,all,pass,,no event overlaps; task export verified,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+B,B6,g03-c2,all,pass,,blur segments 53..63 & 114..119 handled without bridging false events,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+B,B7,g03-c2,all,pass,,consistent with after export SHA f0a1381b039d,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c2r,all,pass,,"1 face + 7 skeletons (28 visible, 22 occluded under occlusion with visibility_reason) in group 1",Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c2r,all,pass,,"50 points placed on target face near centre (370, 442) including estimated occluded points",Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c2r,all,pass,,target face g03-c2r-drv labelled; LaPa teaching licence verified,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A1,g03-c3,all,pass,,480 frames checked; valid v1.1 enums on single track drv-g03,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A2,g03-c3,all,pass,,eye thresholds verified; 15-frame closure 125..139 (<16f) and 8-frame closure 472..479 checked,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A3,g03-c3,all,pass,,"eye occlusion (174..192, 228..254) and mouth occlusion (252..329, 360..394) marked occluded",Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A4,g03-c3,all,pass,,modality=synthetic_rgb recorded accurately in clips.csv,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A5,g03-c3,all,pass,,can_review=true + review_reason set on all blur/occluded/partial_event segments,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c3,all,pass,BAD_GROUP-e27de02bb4,added driver face boxes and grouped face + 7 skeletons on f00178/f00233/f00319; 0 errors in after,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c3,all,pass,,landmark positions and occluded/outside reasons verified on 3 anchors,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c3,all,pass,,"role=driver, driver_id=drv-g03, face_uid=g03-c3-drv, CC0-synthetic permission ok",Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+B,B1,g03-c3,all,pass,,yawn 55..84 and pending eyes_closed 472..479 inside clip 0..479,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+B,B2,g03-c3,all,pass,,yawn 55..84 = 30 frames (1.0s >= 1s confirmed); eye=closed 125..139 = 15 frames (<16f -> false),Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+B,B3,g03-c3,all,pass,,"yawn start=55 true, frame 85 (end+1) false; partial eyes_closed start=472 true..479",Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+B,B4,g03-c3,all,pass,EVENT_STATE_CONFLICT-0cd08424ce,fixed boundary partial eyes_closed 472..479 on CVAT; no missed/extra events remain,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+B,B5,g03-c3,all,pass,,no same-type event overlap; CVAT task export verified,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+B,B6,g03-c3,all,pass,EVENT_DURATION-bdbab9a9af,occluded segments use event=unknown without bridging; 472..479 marked partial_event (pending),Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+B,B7,g03-c3,all,pass,,events.csv consistent with after export SHA 61211a7d1be6,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c3r,all,pass,BAD_GROUP-a3e8a36884,added driver face box g03-c3r-drv and grouped with 7 skeletons (50 unique IDs) on CVAT,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c3r,all,pass,,"50 points placed accurately on expressive face near centre (296, 393)",Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c3r,all,pass,,target face g03-c3r-drv labelled; LaPa teaching licence verified,Khuu Minh Phu,2026-12-07,1cd8a9d3deb2
